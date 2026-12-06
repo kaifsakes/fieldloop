@@ -2,9 +2,25 @@
   "name": "fieldloop",
   "version": "0.1.0",
   "description": "From datasheet to field-verified firmware: a Claude Code playbook, agent team and skills for sensor research loops (capture app, dashboard, bit-exact emulator, pattern search, OTA, field verification) on any sensor, controller or data format.",
-  "author": { "name": "Muhammad Kaif" },
+  "author": {
+    "name": "Muhammad Kaif"
+  },
   "homepage": "https://github.com/kaifsakes/fieldloop",
   "repository": "https://github.com/kaifsakes/fieldloop",
   "license": "Apache-2.0",
-  "keywords": ["embedded", "sensors", "research", "iot", "firmware", "emulator", "data-collection", "agents", "tinyml", "edge"]
+  "keywords": [
+    "embedded",
+    "sensors",
+    "research",
+    "iot",
+    "firmware",
+    "emulator",
+    "data-collection",
+    "agents",
+    "tinyml",
+    "edge"
+  ],
+  "network": {
+    "hosts": []
+  }
 }
