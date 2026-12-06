@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 400" width="1100" height="400" role="img" aria-label="Device versus emulator gate">
+<title>Device versus emulator gate</title>
+<style>
+text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e5ecf6; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.muted { fill: #8ea0bd; }
+
+.lane { stroke: #24324d; stroke-width: 2; }
+.tick { stroke-width: 4; stroke-linecap: round; }
+.link { stroke: #34d399; stroke-width: 2; stroke-dasharray: 110; stroke-dashoffset: 110; animation: link 12.0s infinite; }
+@keyframes link { 0%,8% { stroke-dashoffset: 110; opacity: 1; } 22% { stroke-dashoffset: 0; } 92% { stroke-dashoffset: 0; opacity: 1; } 100% { opacity: 0; } }
+.miss { animation: miss 12.0s infinite; }
+@keyframes miss { 0%,24% { opacity: 0; } 27%,33%,39%,45%,52% { opacity: 1; } 30%,36%,42% { opacity: .25; } 58%,100% { opacity: 0; } }
+.fixed { animation: fixed 12.0s infinite; opacity: 0; }
+@keyframes fixed { 0%,58% { opacity: 0; } 63%,92% { opacity: 1; } 100% { opacity: 0; } }
+.c1 { animation: c1 12.0s infinite; }
+@keyframes c1 { 0%,22% { opacity: 1; } 25%,100% { opacity: 0; } }
+.c2 { animation: c2 12.0s infinite; opacity: 0; }
+@keyframes c2 { 0%,24% { opacity: 0; } 27%,56% { opacity: 1; } 59%,100% { opacity: 0; } }
+.c3 { animation: c3 12.0s infinite; opacity: 0; }
+@keyframes c3 { 0%,59% { opacity: 0; } 62%,92% { opacity: 1; } 100% { opacity: 0; } }
+
+</style>
+<rect x="0" y="0" width="1100" height="400" rx="18" fill="#0b1220"/>
+<rect x="1" y="1" width="1098" height="398" rx="17" fill="none" stroke="#24324d"/>
+<text x="40" y="52" style="font-size:24px;font-weight:800">The truth gate: device = emulator, alarm by alarm</text>
+<text x="40" y="78" class="muted" style="font-size:14px">Every field recording is replayed through the bit-exact emulator. One unexplained mismatch halts field sessions until it is understood (rule R27).</text>
+<text x="130" y="180" text-anchor="end" style="font-size:15px;font-weight:700">device log</text>
+<text x="130" y="290" text-anchor="end" style="font-size:15px;font-weight:700">emulator</text>
+<line class="lane" x1="150" y1="175" x2="1040" y2="175"/><line class="lane" x1="150" y1="285" x2="1040" y2="285"/>
+<line class="tick" x1="203.4" y1="159" x2="203.4" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="203.4" y1="269" x2="203.4" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="203.4" y1="193" x2="203.4" y2="267" style="animation-delay:0.00s"/>
+<line class="tick" x1="301.3" y1="159" x2="301.3" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="301.3" y1="269" x2="301.3" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="301.3" y1="193" x2="301.3" y2="267" style="animation-delay:0.12s"/>
+<line class="tick" x1="425.9" y1="159" x2="425.9" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="425.9" y1="269" x2="425.9" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="425.9" y1="193" x2="425.9" y2="267" style="animation-delay:0.24s"/>
+<line class="tick" x1="541.6" y1="159" x2="541.6" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="541.6" y1="269" x2="541.6" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="541.6" y1="193" x2="541.6" y2="267" style="animation-delay:0.36s"/>
+<line class="tick" x1="666.2" y1="269" x2="666.2" y2="301" stroke="#f87171"/>
+<line class="tick" x1="781.9" y1="159" x2="781.9" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="781.9" y1="269" x2="781.9" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="781.9" y1="193" x2="781.9" y2="267" style="animation-delay:0.60s"/>
+<line class="tick" x1="915.4" y1="159" x2="915.4" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="915.4" y1="269" x2="915.4" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="915.4" y1="193" x2="915.4" y2="267" style="animation-delay:0.72s"/>
+<line class="tick" x1="995.5" y1="159" x2="995.5" y2="191" stroke="#22d3ee"/>
+<line class="tick" x1="995.5" y1="269" x2="995.5" y2="301" stroke="#22d3ee"/>
+<line class="link" x1="995.5" y1="193" x2="995.5" y2="267" style="animation-delay:0.84s"/>
+<g class="miss"><rect x="606.2" y="311" width="120" height="28" rx="6" fill="#f87171" opacity=".18" stroke="#f87171"/><text x="666.2" y="330" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#f87171">HALT</text></g>
+<g class="fixed"><line x1="666.2" y1="264" x2="666.2" y2="306" stroke="#0b1220" stroke-width="9"/><line x1="654.2" y1="285" x2="678.2" y2="285" stroke="#24324d" stroke-width="2"/><text x="666.2" y="330" text-anchor="middle" style="font-size:14px;font-weight:800;fill:#34d399">resolved</text></g>
+<text class="c1" x="40" y="366" style="font-size:15px">Match each device alarm to an emulator alarm within a small window …</text>
+<text class="c2" x="40" y="366" style="font-size:15px;fill:#f87171">… an emulator-only alarm. Stop the field sessions. Don't retune around it: find the cause.</text>
+<text class="c3" x="40" y="366" style="font-size:15px;fill:#34d399">Cause: the chip compares "&gt;", the emulator assumed "≥". Fix the emulator, re-verify every past session, resume.</text>
+<text x="1060" y="386" text-anchor="end" class="muted" style="font-size:12px">fictional example</text>
+</svg>

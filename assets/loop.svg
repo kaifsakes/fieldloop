@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 660" width="1100" height="660" role="img" aria-label="The fieldloop research loop">
+<title>The fieldloop research loop</title>
+<style>
+text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e5ecf6; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.muted { fill: #8ea0bd; }
+
+.node { fill: #111a2e; stroke: #24324d; stroke-width: 2; }
+.num { font-size: 20px; font-weight: 700; text-anchor: middle; dominant-baseline: central; }
+.lab { font-size: 15px; font-weight: 600; }
+.sub { font-size: 12px; fill: #8ea0bd; }
+.track { fill: none; stroke: #24324d; stroke-width: 3; }
+.flow { fill: none; stroke: #22d3ee; stroke-width: 3; stroke-dasharray: 6 10; animation: flow 1.2s linear infinite; opacity: .55; }
+.retune { fill: none; stroke: #a78bfa; stroke-width: 2.5; stroke-dasharray: 5 7; animation: flow 1.2s linear infinite; }
+@keyframes flow { to { stroke-dashoffset: -32; } }
+@keyframes once { 0% { fill: #111a2e; stroke: #24324d; } 30% { fill: #0e3a46; stroke: #22d3ee; } 100% { fill: #0f3329; stroke: #34d399; } }
+@keyframes lit { 0% { fill: #0e3a46; stroke: #22d3ee; } 13.3% { fill: #0e3a46; stroke: #22d3ee; } 17.8% { fill: #111a2e; stroke: #24324d; } 100% { fill: #111a2e; stroke: #24324d; } }
+.gate { fill: #fbbf24; }
+.gatet { font-size: 10px; font-weight: 800; fill: #1a1200; text-anchor: middle; dominant-baseline: central; }
+
+</style>
+<rect x="0" y="0" width="1100" height="660" rx="18" fill="#0b1220"/>
+<rect x="1" y="1" width="1098" height="658" rx="17" fill="none" stroke="#24324d"/>
+<text x="40" y="58" style="font-size:30px;font-weight:800">fieldloop</text>
+<text x="40" y="86" class="muted" style="font-size:15px">Set up once, then loop. Every turn adds real data and evidence.</text>
+<path class="track" d="M95,345 L515,345"/>
+<path class="flow" d="M95,345 L515,345"/>
+<text x="65" y="275" class="muted" style="font-size:13px;font-weight:700;letter-spacing:.08em">SET UP ONCE</text>
+<path class="track" d="M515,345 A205,205 0 1 1 925,345 A205,205 0 1 1 515,345"/>
+<path class="flow" d="M515,345 A205,205 0 1 1 925,345 A205,205 0 1 1 515,345"/>
+<text x="985" y="150" class="muted" style="font-size:13px;font-weight:700;letter-spacing:.08em">THE LOOP ↻</text>
+<path class="retune" d="M563.0,476.8 Q720,440 912.6,274.9"/>
+<text x="720" y="423" text-anchor="middle" style="font-size:12px;fill:#a78bfa;font-weight:600">retune shortcut (11 → 7)</text>
+<text x="720" y="323" text-anchor="middle" style="font-size:17px;font-weight:700">real data → pattern</text>
+<text x="720" y="347" text-anchor="middle" style="font-size:17px;font-weight:700">→ chip → field evidence</text>
+<text x="720" y="371" text-anchor="middle" class="muted" style="font-size:13px">→ more data</text>
+<circle class="node" cx="95.0" cy="345.0" r="27" style="animation: once 1.0s ease-out 0.00s forwards;"/>
+<text class="num" x="95.0" y="345.0">0</text>
+<circle class="gate" cx="115.0" cy="325.0" r="9"/><text class="gatet" x="115.0" y="325.0">H</text>
+<text class="lab" x="95.0" y="395.0" text-anchor="middle">Spec</text>
+<circle class="node" cx="215.0" cy="345.0" r="27" style="animation: once 1.0s ease-out 1.00s forwards;"/>
+<text class="num" x="215.0" y="345.0">1</text>
+<text class="lab" x="215.0" y="395.0" text-anchor="middle">Hardware</text>
+<text class="sub" x="215.0" y="411.0" text-anchor="middle">research</text>
+<circle class="node" cx="335.0" cy="345.0" r="27" style="animation: once 1.0s ease-out 2.00s forwards;"/>
+<text class="num" x="335.0" y="345.0">2</text>
+<circle class="gate" cx="355.0" cy="325.0" r="9"/><text class="gatet" x="355.0" y="325.0">H</text>
+<text class="lab" x="335.0" y="395.0" text-anchor="middle">Capture</text>
+<text class="sub" x="335.0" y="411.0" text-anchor="middle">system</text>
+<circle class="node" cx="515.0" cy="345.0" r="27" style="animation: lit 9.0s linear 3.00s infinite;"/>
+<text class="num" x="515.0" y="345.0">3</text>
+<circle class="gate" cx="535.0" cy="325.0" r="9"/><text class="gatet" x="535.0" y="325.0">H</text>
+<text class="lab" x="467.0" y="341.0" text-anchor="end">Data</text>
+<text class="sub" x="467.0" y="357.0" text-anchor="end">protocol</text>
+<circle class="node" cx="563.0" cy="213.2" r="27" style="animation: lit 9.0s linear 4.00s infinite;"/>
+<text class="num" x="563.0" y="213.2">4</text>
+<text class="lab" x="526.2" y="178.4" text-anchor="end">Dashboard</text>
+<text class="sub" x="526.2" y="194.4" text-anchor="end">ingest + QA</text>
+<circle class="node" cx="684.4" cy="143.1" r="27" style="animation: lit 9.0s linear 5.00s infinite;"/>
+<text class="num" x="684.4" y="143.1">5</text>
+<text class="lab" x="676.1" y="85.8" text-anchor="middle">Label</text>
+<text class="sub" x="676.1" y="101.8" text-anchor="middle">&amp; align</text>
+<circle class="node" cx="822.5" cy="167.5" r="27" style="animation: lit 9.0s linear 6.00s infinite;"/>
+<text class="num" x="822.5" y="167.5">6</text>
+<text class="lab" x="846.5" y="121.9" text-anchor="start">Emulator</text>
+<text class="sub" x="846.5" y="137.9" text-anchor="start">bit-exact</text>
+<circle class="node" cx="912.6" cy="274.9" r="27" style="animation: lit 9.0s linear 7.00s infinite;"/>
+<text class="num" x="912.6" y="274.9">7</text>
+<text class="lab" x="957.7" y="254.5" text-anchor="start">Pattern</text>
+<text class="sub" x="957.7" y="270.5" text-anchor="start">search</text>
+<circle class="node" cx="912.6" cy="415.1" r="27" style="animation: lit 9.0s linear 8.00s infinite;"/>
+<text class="num" x="912.6" y="415.1">8</text>
+<circle class="gate" cx="932.6" cy="395.1" r="9"/><text class="gatet" x="932.6" y="395.1">H</text>
+<text class="lab" x="957.7" y="427.5" text-anchor="start">Validate</text>
+<text class="sub" x="957.7" y="443.5" text-anchor="start">hold out groups</text>
+<circle class="node" cx="822.5" cy="522.5" r="27" style="animation: lit 9.0s linear 9.00s infinite;"/>
+<text class="num" x="822.5" y="522.5">9</text>
+<circle class="gate" cx="842.5" cy="502.5" r="9"/><text class="gatet" x="842.5" y="502.5">H</text>
+<text class="lab" x="846.5" y="560.1" text-anchor="start">Deploy</text>
+<text class="sub" x="846.5" y="576.1" text-anchor="start">OTA + shadow</text>
+<circle class="node" cx="684.4" cy="546.9" r="27" style="animation: lit 9.0s linear 10.00s infinite;"/>
+<text class="num" x="684.4" y="546.9">10</text>
+<circle class="gate" cx="704.4" cy="526.9" r="9"/><text class="gatet" x="704.4" y="526.9">H</text>
+<text class="lab" x="676.1" y="600.2" text-anchor="middle">Field</text>
+<text class="sub" x="676.1" y="616.2" text-anchor="middle">verify</text>
+<circle class="node" cx="563.0" cy="476.8" r="27" style="animation: lit 9.0s linear 11.00s infinite;"/>
+<text class="num" x="563.0" y="476.8">11</text>
+<text class="lab" x="526.2" y="503.6" text-anchor="end">Iterate</text>
+<text class="sub" x="526.2" y="519.6" text-anchor="end">more data / retune</text>
+<circle r="9" fill="#22d3ee" opacity="0">
+  <animate attributeName="opacity" values="0;1" dur="0.01s" begin="0s" fill="freeze"/>
+  <animateMotion dur="3.0s" begin="0s" fill="freeze" path="M95,345 L515,345"/>
+  <animate attributeName="opacity" values="1;0" dur="0.01s" begin="3.0s" fill="freeze"/>
+</circle>
+<circle r="9" fill="#22d3ee" opacity="0">
+  <animate attributeName="opacity" values="0;1" dur="0.01s" begin="3.0s" fill="freeze"/>
+  <animateMotion dur="9.0s" begin="3.0s" repeatCount="indefinite" path="M515,345 A205,205 0 1 1 925,345 A205,205 0 1 1 515,345"/>
+</circle>
+<circle class="gate" cx="49" cy="634" r="9"/><text class="gatet" x="49" y="634">H</text>
+<text x="66" y="638" class="muted" style="font-size:13px">human gate: you record, label, flash, approve, or open the holdout. Claude agents do the rest and write down what they did.</text>
+</svg>

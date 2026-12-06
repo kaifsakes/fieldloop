@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 640" width="1100" height="640" role="img" aria-label="The fieldloop agent team and feedback loops">
+<title>The fieldloop agent team and feedback loops</title>
+<style>
+text { font-family: ui-sans-serif, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif; fill: #e5ecf6; }
+.mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; }
+.muted { fill: #8ea0bd; }
+
+.edge { stroke: #24324d; stroke-width: 2; fill: none; }
+.l2 { stroke: #a78bfa; stroke-width: 2.5; fill: none; stroke-dasharray: 5 7; animation: fl 1s linear infinite; }
+.l1 { stroke: #34d399; stroke-width: 2.5; fill: none; stroke-dasharray: 5 7; animation: fl 1.4s linear infinite; }
+@keyframes fl { to { stroke-dashoffset: -24; } }
+.box { fill: #111a2e; stroke-width: 2; }
+.nm { font-size: 14px; font-weight: 700; text-anchor: middle; }
+.ds { font-size: 11px; fill: #8ea0bd; text-anchor: middle; }
+.pk { font-size: 11px; font-weight: 700; }
+
+</style>
+<rect x="0" y="0" width="1100" height="640" rx="18" fill="#0b1220"/>
+<rect x="1" y="1" width="1098" height="638" rx="17" fill="none" stroke="#24324d"/>
+<text x="40" y="52" style="font-size:24px;font-weight:800">The team: Claude agents with fixed roles, handing work off through files</text>
+<text x="40" y="78" class="muted" style="font-size:14px">The researcher proposes and the validator scores (never the same agent). Field results flow back in. You hold every irreversible step.</text>
+<line class="edge" x1="560" y1="140" x2="430" y2="320"/>
+<line class="edge" x1="150" y1="175" x2="430" y2="320"/>
+<line class="edge" x1="140" y1="320" x2="430" y2="320"/>
+<line class="edge" x1="150" y1="465" x2="430" y2="320"/>
+<line class="edge" x1="225" y1="565" x2="430" y2="320"/>
+<line class="edge" x1="460" y1="565" x2="430" y2="320"/>
+<line class="edge" x1="690" y1="565" x2="430" y2="320"/>
+<line class="edge" x1="920" y1="320" x2="430" y2="320"/>
+<path class="l1" d="M685,140 L815,140"/>
+<path class="l1" d="M920,166 L920,294"/>
+<path class="l1" d="M805,480 C680,480 710,260 620,166"/>
+<path class="l2" d="M880,346 L880,454"/>
+<path class="l2" d="M960,454 L960,346"/>
+<rect class="box" x="435.0" y="114" width="250" height="52" rx="10" stroke="#fbbf24"/>
+<text class="nm" x="560" y="136" style="fill:#fbbf24">You</text>
+<text class="ds" x="560" y="154">record · label · flash · approve</text>
+<rect class="box" x="305.0" y="294" width="250" height="52" rx="10" stroke="#22d3ee"/>
+<text class="nm" x="430" y="316" style="fill:#22d3ee">loop-lead</text>
+<text class="ds" x="430" y="334">routes work · keeps STATUS · gates</text>
+<rect class="box" x="45.0" y="149" width="210" height="52" rx="10" stroke="#e5ecf6"/>
+<text class="nm" x="150" y="171" style="fill:#e5ecf6">hardware-researcher</text>
+<text class="ds" x="150" y="189">datasheets → constraints</text>
+<rect class="box" x="35.0" y="294" width="210" height="52" rx="10" stroke="#e5ecf6"/>
+<text class="nm" x="140" y="316" style="fill:#e5ecf6">firmware-engineer</text>
+<text class="ds" x="140" y="334">logging · alarms · OTA</text>
+<rect class="box" x="45.0" y="439" width="210" height="52" rx="10" stroke="#e5ecf6"/>
+<text class="nm" x="150" y="461" style="fill:#e5ecf6">app-engineer</text>
+<text class="ds" x="150" y="479">capture · labels · export</text>
+<rect class="box" x="120.0" y="539" width="210" height="52" rx="10" stroke="#e5ecf6"/>
+<text class="nm" x="225" y="561" style="fill:#e5ecf6">dashboard-engineer</text>
+<text class="ds" x="225" y="579">ingest · QA · labels</text>
+<rect class="box" x="355.0" y="539" width="210" height="52" rx="10" stroke="#e5ecf6"/>
+<text class="nm" x="460" y="561" style="fill:#e5ecf6">emulator-engineer</text>
+<text class="ds" x="460" y="579">bit-exact · export gate</text>
+<rect class="box" x="595.0" y="539" width="190" height="52" rx="10" stroke="#8ea0bd"/>
+<text class="nm" x="690" y="561" style="fill:#8ea0bd">reviewer</text>
+<text class="ds" x="690" y="579">independent review</text>
+<rect class="box" x="815.0" y="114" width="210" height="52" rx="10" stroke="#34d399"/>
+<text class="nm" x="920" y="136" style="fill:#34d399">field-analyst</text>
+<text class="ds" x="920" y="154">device = emulator? · FA/h</text>
+<rect class="box" x="815.0" y="294" width="210" height="52" rx="10" stroke="#a78bfa"/>
+<text class="nm" x="920" y="316" style="fill:#a78bfa">pattern-researcher</text>
+<text class="ds" x="920" y="334">hypotheses · batches</text>
+<rect class="box" x="805.0" y="454" width="230" height="52" rx="10" stroke="#a78bfa"/>
+<text class="nm" x="920" y="476" style="fill:#a78bfa">validator</text>
+<text class="ds" x="920" y="494">hold out groups · holdout once</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.000;0.001;0.160;0.161;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M685,140 L815,140" keyPoints="0;0;0;1;1;1" keyTimes="0;0.000;0.001;0.160;0.161;1" calcMode="linear"/><rect x="-55" y="-11" width="110" height="22" rx="11" fill="#fbbf24"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">OTA + field data</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.180;0.181;0.320;0.321;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M920,166 L920,294" keyPoints="0;0;0;1;1;1" keyTimes="0;0.180;0.181;0.320;0.321;1" calcMode="linear"/><rect x="-49" y="-11" width="98" height="22" rx="11" fill="#34d399"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">hard negatives</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.340;0.341;0.440;0.441;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M880,346 L880,454" keyPoints="0;0;0;1;1;1" keyTimes="0;0.340;0.341;0.440;0.441;1" calcMode="linear"/><rect x="-36" y="-11" width="72" height="22" rx="11" fill="#a78bfa"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">batch.json</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.460;0.461;0.560;0.561;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M960,454 L960,346" keyPoints="0;0;0;1;1;1" keyTimes="0;0.460;0.461;0.560;0.561;1" calcMode="linear"/><rect x="-23" y="-11" width="46" height="22" rx="11" fill="#a78bfa"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">scores</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.580;0.581;0.680;0.681;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M880,346 L880,454" keyPoints="0;0;0;1;1;1" keyTimes="0;0.580;0.581;0.680;0.681;1" calcMode="linear"/><rect x="-36" y="-11" width="72" height="22" rx="11" fill="#a78bfa"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">batch.json</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.700;0.701;0.800;0.801;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M960,454 L960,346" keyPoints="0;0;0;1;1;1" keyTimes="0;0.700;0.701;0.800;0.801;1" calcMode="linear"/><rect x="-23" y="-11" width="46" height="22" rx="11" fill="#a78bfa"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">scores</text></g>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0;0" keyTimes="0;0.820;0.821;0.980;0.981;1" dur="8.0s" repeatCount="indefinite"/><animateMotion dur="8.0s" repeatCount="indefinite" path="M805,480 C680,480 710,260 620,166" keyPoints="0;0;0;1;1;1" keyTimes="0;0.820;0.821;0.980;0.981;1" calcMode="linear"/><rect x="-36" y="-11" width="72" height="22" rx="11" fill="#34d399"/><text class="pk" x="0" y="4" text-anchor="middle" style="fill:#0b1220">release v2</text></g>
+<line x1="40" y1="618" x2="80" y2="618" class="l2"/><text x="90" y="622" class="muted" style="font-size:13px">research loop (hours)</text>
+<line x1="260" y1="618" x2="300" y2="618" class="l1"/><text x="310" y="622" class="muted" style="font-size:13px">field loop (weeks)</text>
+<text x="1060" y="622" text-anchor="end" class="muted" style="font-size:13px">+ truth, contract, design and lesson loops (see AGENTS.md)</text>
+</svg>

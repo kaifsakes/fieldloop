@@ -1,0 +1,11 @@
+{
+  "description": "fieldloop guard rails: resume from STATUS at session start; human gates on flashing, installing, releasing and the holdout (rule R32).",
+  "hooks": {
+    "SessionStart": [
+      { "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/session_start.mjs\"" } ] }
+    ],
+    "PreToolUse": [
+      { "matcher": "Bash|Read|Grep|Glob|Write|Edit|NotebookEdit", "hooks": [ { "type": "command", "command": "node \"${CLAUDE_PLUGIN_ROOT}/hooks/human_gate.mjs\"" } ] }
+    ]
+  }
+}

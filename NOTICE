@@ -1,0 +1,11 @@
+fieldloop
+Copyright 2026 Muhammad Kaif
+
+Licensing:
+- Code, Claude Code skills (skills/), agent definitions (agents/), hooks (hooks/), scripts (scripts/,
+  assets/src/), plugin manifests (.claude-plugin/) and templates (templates/) are licensed under the
+  Apache License, Version 2.0 (see LICENSE).
+- The playbook text (playbook/), the examples (examples/), the README and the generated images in
+  assets/ are licensed under Creative Commons Attribution 4.0 International (CC BY 4.0, see LICENSE-docs).
+
+All examples, part names and numbers in this repository are fictional and illustrative.

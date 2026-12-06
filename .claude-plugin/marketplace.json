@@ -1,0 +1,14 @@
+{
+  "name": "fieldloop",
+  "description": "fieldloop: a Claude Code playbook and agent team that takes any sensor project from datasheet to field-verified firmware.",
+  "owner": {
+    "name": "Muhammad Kaif"
+  },
+  "plugins": [
+    {
+      "name": "fieldloop",
+      "source": "./",
+      "description": "From datasheet to field-verified firmware: a Claude Code playbook and agent team for sensor research loops."
+    }
+  ]
+}

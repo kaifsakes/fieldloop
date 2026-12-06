@@ -1,0 +1,5 @@
+group_id,role,first_recording,notes
+G01,tuning,,
+G02,tuning,,
+G03,testing,,
+G04,holdout,,
