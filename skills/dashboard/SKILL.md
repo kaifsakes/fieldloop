@@ -10,7 +10,7 @@ description: Stage 4 of fieldloop. Builds the analysis dashboard for any data fo
 **Rules:** R6, R7, R8, R9.
 
 ## Steps
-1. Pick the stack with the user. Default: Python with a local web UI (Dash, Streamlit or a small FastAPI + JS app), SQLite plus Parquet, running offline. Paths come from config.
+1. Pick the stack with the user. Default: Python with a local web UI (Dash, Streamlit or a small FastAPI + JS app), SQLite plus Parquet, running offline. Paths come from config. Stay in Python; if an ingest or QA pass is later measured too slow, run the check in `docs/fieldloop/14-python-or-rust.md` before moving any part of it to Rust.
 2. **Ingest:**
    - SHA-256 of each file;
    - the original archived as `data/imports/<sha16>/`;

@@ -54,6 +54,8 @@ Side examples:
 
 The search ([07](07-pattern-search.md)) evaluates thousands of configurations on hours of data, and the byte-level interpreter may be too slow. Write a **vectorised evaluator** for the common program shapes, working on precomputed target-format inputs.
 
+Write it in Python first (NumPy, Numba for loops that carry state). Once the emulator and the surrogate run on the real tuning store, run the **Python-or-Rust check** in [14-python-or-rust](14-python-or-rust.md). Move a kernel to Rust only if it passes, and record the result as a decision either way.
+
 ### 4. Parity test (R15)
 
 - Generate random programs or configurations within the resource limits, and random or recorded inputs.

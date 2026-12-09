@@ -27,7 +27,7 @@ description: Stage 7 of fieldloop. Finds the pattern through the research loop (
 3. **Validator: check, then run.**
    - The PREREG entry must be concrete.
    - The parity test must be green.
-   - Run the batch (resumable) → `research/runs/batchN/results.jsonl`.
+   - Run the batch (resumable) → `research/runs/batchN/results.jsonl`. If it misses its time slot, ask the emulator-engineer to run the Python-or-Rust check (`docs/fieldloop/14-python-or-rust.md`); don't shrink the pre-registered batch to fit.
    - Then choose a flat region, run the combination search with eligibility rules, and **leave-one-group-out of the whole selection**.
    - Write `RUN_LOG.md`.
 4. **Researcher: read.**

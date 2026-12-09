@@ -33,9 +33,10 @@ The running example in every chapter is **PumpGuard**, a fictional project that 
 | 10 | Field verify | See it work (or not) in real life | [10-field-verify](10-field-verify.md) | `field-verify` | field-analyst | Device = emulator on every alarm; FA/h with bounds |
 | 11 | Iterate | Decide what the next loop needs | [11-iterate](11-iterate.md) | `iterate` | loop-lead | Decision recorded with evidence |
 
-Two chapters cover all stages:
+Three chapters cover all stages:
 - [12-team](12-team.md): running Claude as a team (modes, roles, loops L1–L6, STATUS, checkpoints, contracts, human gates).
 - [13-pitfalls](13-pitfalls.md): a catalogue of failure patterns, with the rule each one produced.
+- [14-python-or-rust](14-python-or-rust.md): the measured check that decides whether a PC-side kernel (emulator, surrogate, batch scorer, ingest) moves from Python to Rust.
 
 ## The five ideas everything else follows from
 

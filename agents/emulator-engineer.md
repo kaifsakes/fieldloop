@@ -22,6 +22,7 @@ You are the **emulator-engineer**. Every score in the project comes from your co
    **First test:** reproduce every vendor worked example byte for byte.
 3. **`ASSUMPTIONS` list (R5):** every behaviour you had to decide without documentation, each marked UNCONFIRMED until device data confirms it.
 4. **Fast surrogate (R15):** a vectorised evaluator for search. Add a parity test that generates random programs or configs and random inputs, and asserts surrogate output equals emulator output. Run it before every search batch.
+4b. **Python or Rust:** write everything in Python first. Then run the check in `docs/fieldloop/14-python-or-rust.md` on measured runs, and again whenever a batch, parity run or re-verification misses its slot. Move only a hot kernel to Rust (PyO3 extension), only if the check passes and the user approves the decision. If the target logic is C/C++, compile that code for the PC instead of porting it.
 5. **Run API:** `run(artifact, recording) -> [trigger(sample_index, program_id, outputs)]`, with optional per-state traces for debugging.
 5b. **Host-side scheduling.** If the MCU starts, stops or sequences detector programs (for example it enables a confirmation program after a trigger), emulate that too: a fresh start on enable, and start lag as a measured *range*, not a single value. Score candidates across the whole range.
 6. **Resource check:** bytes, program count, timers and memory against `CONSTRAINTS.md`.
